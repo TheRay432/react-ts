@@ -1,4 +1,5 @@
 import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
+import FlashSalePage from "./pages/FlashSalePage.tsx";
 import ProductListPage from "./pages/ProductListPage.tsx";
 import ProfileFormTestPage from "./pages/ProfileFormTestPage.tsx";
 
@@ -18,6 +19,12 @@ function HomePage() {
         >
           商品列表
         </Link>
+        <Link
+          to="/flash-sale"
+          className="rounded-lg bg-indigo-600 px-5 py-2 font-medium text-white hover:bg-indigo-500"
+        >
+          限時搶購
+        </Link>
       </div>
     </main>
   );
@@ -29,6 +36,7 @@ function App() {
       <Routes>
         <Route path="/profile-test" element={<ProfileFormTestPage />} />
         <Route path="/products" element={<ProductListPage />} />
+        <Route path="/flash-sale" element={<FlashSalePage />} />
         <Route path="*" element={<HomePage />} />
       </Routes>
     </BrowserRouter>
