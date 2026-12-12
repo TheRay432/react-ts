@@ -1,32 +1,30 @@
-# React + TypeScript + Vite
+# react18-ts-tailwind
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 如何啟動
 
-Currently, two official plugins are available:
+### 環境需求
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js：`^20.19.0` 或 `>=22.12.0`（Vite 8 的要求；開發時使用 v24.22.1）
+- npm：隨 Node.js 安裝即可（開發時使用 11.19.1）
 
-## React Compiler
+### 安裝
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 啟動開發伺服器
+
+```bash
+npm run dev
+```
+
+開啟終端機顯示的網址（預設 `http://localhost:5173/`），在首頁點「會員資料編輯測試」進入測試頁（`/profile-test`）。
+
+### 其他指令
+
+| 指令 | 用途 |
+|------|------|
+| `npm run build` | 型別檢查並建置正式版本到 `dist/` |
+| `npm run preview` | 在本機預覽建置結果 |
+| `npm run lint` | 執行 oxlint 程式碼檢查 |
