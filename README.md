@@ -23,6 +23,7 @@ npm run dev
 
 - 「會員資料編輯測試」進入題 1 測試頁（`/profile-test`），說明見 [README1.md](./README1.md)
 - 「商品列表」進入題 2 商品列表頁（`/products`），說明見 [README2.md](./README2.md)
+- 「限時搶購」進入題 3 限時搶購頁（`/flash-sale`），說明見 [README3.md](./README3.md)
 
 ### 其他指令
 
