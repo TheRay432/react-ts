@@ -19,7 +19,10 @@ npm install
 npm run dev
 ```
 
-開啟終端機顯示的網址（預設 `http://localhost:5173/`），在首頁點「會員資料編輯測試」進入測試頁（`/profile-test`）。
+開啟終端機顯示的網址（預設 `http://localhost:5173/`），在首頁點：
+
+- 「會員資料編輯測試」進入題 1 測試頁（`/profile-test`），說明見 [README1.md](./README1.md)
+- 「商品列表」進入題 2 商品列表頁（`/products`），說明見 [README2.md](./README2.md)
 
 ### 其他指令
 
